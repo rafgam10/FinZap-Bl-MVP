@@ -14,6 +14,11 @@ def create_app():
     try:
         from .routes import register_routes
         register_routes(app)
+        
+        # Import Models
+        from src.models.usuario_model import Usuario
+        
+        
     except Exception:
         pass
 
